@@ -1,11 +1,11 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import EmpressEmbodimentBot from './App';
+import OneThousandClub from './otc/OneThousandClub';
 import './index.css';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <EmpressEmbodimentBot />
+    <OneThousandClub />
   </React.StrictMode>
 );
